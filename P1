@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+<head>
+<title>
+Welcome
+</title>
+</head>
+<body>
+document .write("Hello");
+alert(kbp);
+</body>
+</html>
